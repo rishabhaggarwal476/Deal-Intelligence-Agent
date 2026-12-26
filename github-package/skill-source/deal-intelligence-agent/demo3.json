@@ -1,0 +1,2757 @@
+{
+ "settings": {
+  "meta": {
+   "refreshed": "26 December 2026"
+  }
+ },
+ "criteria": {
+  "v1": {
+   "version": 1,
+   "text": "Defensible technology, Indian leadership or global scale. Healthcare first, plus enterprise AI and deep tech.",
+   "stages": "Seed, Pre-Series A, Series A, Series B",
+   "chequeMin": 1,
+   "chequeMax": 5,
+   "ownMin": 8,
+   "ownMax": 20,
+   "horizon": "7 to 10 years",
+   "moic": 10,
+   "exclusions": "",
+   "weights": {
+    "team": 15,
+    "product": 20,
+    "traction": 15,
+    "market": 15,
+    "economics": 10,
+    "regulation": 5,
+    "valuation": 10,
+    "coinvestor": 5,
+    "mandate": 5
+   },
+   "watchlist": "",
+   "effective": "2026-06-01",
+   "custom": []
+  }
+ },
+ "deals": {
+  "D-202606-innefu-B": {
+   "company": "Innefu Labs",
+   "business": "AI software for national security, policing and enterprise security",
+   "sector": "AI",
+   "stage": "Series B",
+   "type": "Equity",
+   "date": "2026-06-05",
+   "amount": 30,
+   "currency": "USD m",
+   "usd": 30,
+   "investors": "Panthera Growth Partners",
+   "sources": [
+    {
+     "name": "Economic Times via inkl",
+     "url": "https://www.inkl.com/news/ai-startup-innefu-labs-bags-30-million-in-funding-from-panthera-growth-partners",
+     "date": "5 June 2026"
+    },
+    {
+     "name": "Ascendants, new shares and secondary mix",
+     "url": "https://ascendants.in/business-stories/innefu-labs-raises-30-million/",
+     "date": "about 6 June 2026"
+    },
+    {
+     "name": "Entrackr weekly, 1 to 6 June",
+     "url": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-june-1-june-6-12007025",
+     "date": "6 June 2026"
+    },
+    {
+     "name": "BSA roundup, 1 to 6 June (lists Inc42 and YourStory as its sources)",
+     "url": "https://www.bhavyasharmaandassociates.com/weekly-funding-roundup-1-june-6-june-2026-indian-startups/",
+     "date": "undated page, covers 1 to 5 June"
+    },
+    {
+     "name": "The Invincible India profile (used only under Learned afterwards)",
+     "url": "https://theinvincibleindia.in/innefu-labs-deep-dive/",
+     "date": "about September 2026"
+    }
+   ],
+   "valuation": "Not disclosed",
+   "valuationKnown": false,
+   "india": "New Delhi headquarters",
+   "call": "Should have looked closer",
+   "confidence": "Medium",
+   "fit": "Partial",
+   "reason": "A profitable Indian AI company, with FY25 profit of ₹34.2 crore on revenue of ₹103 crore. The price and new-money split are undisclosed.",
+   "action": "Ask a security-sector contact for a reference on deployments and collections.",
+   "relationship": "Unknown",
+   "status": "Pending review",
+   "watch": true,
+   "ratings": {
+    "product": [
+     3,
+     "Own platform in use by security agencies; performance not independently verified"
+    ],
+    "traction": [
+     4,
+     "FY25 revenue ₹103 crore, up from ₹62.7 crore; net profit ₹34.2 crore, up about 90%"
+    ],
+    "market": [
+     3,
+     "Paying government and enterprise demand, shown by profit"
+    ],
+    "economics": [
+     4,
+     "Profitable; cash collection unknown"
+    ],
+    "mandate": [
+     3,
+     "Enterprise AI at Series B; ownership for our cheque size is unknown"
+    ]
+   },
+   "score": 67.7,
+   "coverage": 65,
+   "amountNote": "Mix of new shares and secondary sales; split not disclosed",
+   "thesis": "Reported profit is rare for an AI company at this stage, and government security work is hard for outsiders to enter.",
+   "risks": [
+    "Revenue may depend on a few government buyers and slow procurement",
+    "An undisclosed part of the round paid existing holders, not the company",
+    "Accuracy claims need independent testing"
+   ],
+   "questions": [
+    "What was the post-money valuation, and how much was new money?",
+    "What share of revenue comes from the five largest customers?",
+    "How long do collections take?"
+   ],
+   "change": "A price that supports 10x and evidence of repeat revenue would move this up. Heavy dependence on one-off tenders would move it to a pass.",
+   "quality": "Promising. Profit is reported, customer concentration is not.",
+   "economics": "Unknown. No valuation and a mixed primary and secondary round.",
+   "later": [
+    "A September 2026 profile questioned its facial recognition accuracy, citing Delhi Police records. It appeared after this period, so it did not affect the call, but it is a priority diligence question."
+   ],
+   "companyId": "C-innefu-labs",
+   "updated": "2026-12-23",
+   "mixed": true
+  },
+  "D-202606-truefan-A": {
+   "company": "TrueFan AI",
+   "business": "AI video generation for brands",
+   "sector": "AI",
+   "stage": "Series A",
+   "type": "Equity",
+   "date": "2026-06-04",
+   "amount": 10,
+   "currency": "USD m",
+   "usd": 10,
+   "investors": "Baring Private Equity Partners India, Z3Partners, IAN Alpha Fund, 3Lines VC",
+   "sources": [
+    {
+     "name": "Entrackr weekly, 1 to 6 June",
+     "url": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-june-1-june-6-12007025",
+     "date": "6 June 2026"
+    },
+    {
+     "name": "BSA roundup, 1 to 6 June (lists Inc42 and YourStory as its sources)",
+     "url": "https://www.bhavyasharmaandassociates.com/weekly-funding-roundup-1-june-6-june-2026-indian-startups/",
+     "date": "undated page, covers 1 to 5 June"
+    }
+   ],
+   "valuation": "Not disclosed",
+   "valuationKnown": false,
+   "india": "Listed as an Indian startup in the roundups; not independently checked",
+   "call": "Should have looked closer",
+   "confidence": "Low",
+   "fit": "Partial",
+   "reason": "Roundup evidence only. The company fits a target sector, but nothing found so far supports a decision either way.",
+   "action": "Check paid retention and video generation cost before a call.",
+   "relationship": "Unknown",
+   "status": "Pending review",
+   "watch": false,
+   "score": null,
+   "coverage": 0,
+   "questions": [
+    "Do brands renew, or buy single campaigns?",
+    "What is gross margin after model costs?"
+   ],
+   "companyId": "C-truefan-ai",
+   "updated": "2026-12-23"
+  },
+  "D-202606-equalai-B": {
+   "company": "Equal AI",
+   "business": "Consumer AI assistant",
+   "sector": "AI",
+   "stage": "Series B",
+   "type": "Equity",
+   "date": "2026-06-12",
+   "amount": 30,
+   "currency": "USD m",
+   "usd": 30,
+   "investors": "Prosus Ventures, Tomales Bay Capital, Think Investments, Valiant Fund, others",
+   "sources": [
+    {
+     "name": "Entrackr weekly, 8 to 13 June",
+     "url": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-june-8-june-13-12033344",
+     "date": "13 June 2026"
+    },
+    {
+     "name": "Inc42 weekly, 8 to 12 June",
+     "url": "https://inc42.com/buzz/from-gps-renewables-to-equal-ai-indian-startups-raised-243-mn-this-week/",
+     "date": "13 June 2026"
+    }
+   ],
+   "valuation": "Not disclosed",
+   "valuationKnown": false,
+   "india": "Listed as an Indian startup in the roundups; not independently checked",
+   "call": "Should have looked closer",
+   "confidence": "Low",
+   "fit": "Partial",
+   "reason": "Consumer rather than enterprise AI, so it sits outside the stated preference. That is not a hard exclusion, and there is no evidence yet on quality or price.",
+   "action": "No action unless consumer AI becomes a priority.",
+   "relationship": "Unknown",
+   "status": "Pending review",
+   "watch": false,
+   "score": null,
+   "coverage": 0,
+   "companyId": "C-equal-ai",
+   "updated": "2026-12-23"
+  },
+  "D-202606-ethereal-B": {
+   "company": "Ethereal Machines",
+   "business": "Precision parts made on its own 5-axis machines",
+   "sector": "Deep tech",
+   "stage": "Series B",
+   "type": "Equity",
+   "date": "2026-06-11",
+   "amount": 28.5,
+   "currency": "USD m",
+   "usd": 28.5,
+   "investors": "Avataar Ventures, Peak XV Partners, Novellus Systems, others",
+   "sources": [
+    {
+     "name": "Askfuzz, round and valuation",
+     "url": "https://askfuzz.ai/discover/news/startups/ethereal-machines-raises-28-5m-series-b-for-precision-manufacturing",
+     "date": "11 June 2026"
+    },
+    {
+     "name": "Lucidity Insights, earlier report with FY25 revenue and loss",
+     "url": "https://lucidityinsights.com/news/ethereal-machines-secures-285m-series-b",
+     "date": "26 April 2026"
+    },
+    {
+     "name": "Inc42 weekly, 8 to 12 June",
+     "url": "https://inc42.com/buzz/from-gps-renewables-to-equal-ai-indian-startups-raised-243-mn-this-week/",
+     "date": "13 June 2026"
+    },
+    {
+     "name": "Entrackr weekly, 8 to 13 June",
+     "url": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-june-8-june-13-12033344",
+     "date": "13 June 2026"
+    }
+   ],
+   "valuation": "₹1,470 crore after the round, about US$158m",
+   "valuationKnown": true,
+   "india": "Bengaluru headquarters",
+   "call": "Right to pass",
+   "confidence": "Medium",
+   "fit": "Partial",
+   "reason": "Price. ₹1,470 crore is about 128 times reported FY25 revenue of ₹11.45 crore.",
+   "action": "Check the FY26 filing when published. Reopen only if revenue has grown several times.",
+   "relationship": "Unknown",
+   "status": "Pending review",
+   "watch": false,
+   "ratings": {
+    "team": [
+     3,
+     "Two founders have built machine tools together since 2014"
+    ],
+    "product": [
+     3,
+     "Own multi-axis machines; precision figures are company claims"
+    ],
+    "traction": [
+     2,
+     "₹11.45 crore FY25 revenue with more than 60 machines"
+    ],
+    "economics": [
+     2,
+     "FY25 loss of ₹27.27 crore, more than twice revenue"
+    ],
+    "valuation": [
+     1,
+     "About 128 times FY25 revenue"
+    ],
+    "mandate": [
+     3,
+     "Series B advanced manufacturing; a US$5m cheque buys only about 3.2%"
+    ]
+   },
+   "score": 48.0,
+   "coverage": 75,
+   "amountNote": "Conflicting: ₹264.5 crore in reports based on filings, ₹272 crore in another June report",
+   "dateNote": "Company announcement. Press had already reported the round on 26 April 2026.",
+   "thesis": "Building its own machines could give it a cost and precision advantage in aerospace, defence and semiconductor parts.",
+   "risks": [
+    "Value rose 3.8 times in two years ahead of reported revenue",
+    "FY25 loss of ₹27.27 crore on ₹11.45 crore of revenue",
+    "A new factory needs heavy capital",
+    "FY25 ended in March 2025, so current revenue may be much higher"
+   ],
+   "questions": [
+    "What were FY26 revenue and the confirmed order book?",
+    "What are yield and margin per machine hour?"
+   ],
+   "change": "FY26 revenue several times higher with firm orders would reopen this.",
+   "quality": "Credible engineering, limited reported revenue.",
+   "economics": "Weak for this mandate. US$5m buys about 3.2%. A 10x return needs an exit equity value near US$2.6 billion, assuming 40% later dilution and no follow-on.",
+   "companyId": "C-ethereal-machines",
+   "updated": "2026-12-23",
+   "postUsd": 158
+  },
+  "D-202606-exponent-B2": {
+   "company": "Exponent Energy",
+   "business": "Rapid charging for commercial electric vehicles",
+   "sector": "Deep tech",
+   "stage": "Series B",
+   "type": "Equity",
+   "date": "2026-06-10",
+   "amount": 200,
+   "currency": "INR cr",
+   "usd": 21.1,
+   "investors": "360 ONE Asset, TDK Ventures, Hitachi Ventures, Lightspeed, Eight Roads Ventures, 3one4 Capital, AdvantEdge VC",
+   "sources": [
+    {
+     "name": "Entrackr weekly, 8 to 13 June",
+     "url": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-june-8-june-13-12033344",
+     "date": "13 June 2026"
+    },
+    {
+     "name": "Inc42 weekly, 8 to 12 June",
+     "url": "https://inc42.com/buzz/from-gps-renewables-to-equal-ai-indian-startups-raised-243-mn-this-week/",
+     "date": "13 June 2026"
+    }
+   ],
+   "valuation": "Not disclosed",
+   "valuationKnown": false,
+   "india": "Listed as an Indian startup in the roundups; not independently checked",
+   "call": "Should have looked closer",
+   "confidence": "Low",
+   "fit": "Partial",
+   "reason": "Roundup evidence only. The company fits a target sector, but nothing found so far supports a decision either way.",
+   "action": "Ask for charger utilisation and battery warranty data.",
+   "relationship": "Unknown",
+   "status": "Pending review",
+   "watch": false,
+   "score": null,
+   "coverage": 0,
+   "questions": [
+    "How much does each charging site earn at current use?",
+    "Who carries the battery warranty risk?"
+   ],
+   "companyId": "C-exponent-energy",
+   "updated": "2026-12-23"
+  },
+  "D-202606-immuneel-B": {
+   "company": "Immuneel Therapeutics",
+   "business": "CAR-T cell therapy for blood cancer",
+   "sector": "Healthcare",
+   "stage": "Series B",
+   "type": "Equity",
+   "date": "2026-06-08",
+   "amount": 100,
+   "currency": "INR cr",
+   "usd": 10.5,
+   "investors": "Singularity AMC, Rainmatter, Kiran Mazumdar-Shaw, Eight Roads Ventures, F-Prime Capital",
+   "sources": [
+    {
+     "name": "DealStreetAsia",
+     "url": "https://www.dealstreetasia.com/stories/immuneel-therapeutics-funding-484898",
+     "date": "8 June 2026"
+    },
+    {
+     "name": "Venture Intelligence news",
+     "url": "https://news.ventureintelligence.com/private-equity/oncology-focused-immuneel-therapeutics-raises-rs.100-cr-led-by-singularity-amc,-rainmatter",
+     "date": "8 June 2026"
+    },
+    {
+     "name": "StartupStory, earlier valuation",
+     "url": "https://startupstorymedia.com/immuneel-therapeutics-secures-100-crores-in-series-b-funding/",
+     "date": "8 June 2026"
+    },
+    {
+     "name": "IndiaMedToday",
+     "url": "https://indiamedtoday.com/immuneel-therapeutics-secures-over-%E2%82%B9100-crore-series-b-funding/",
+     "date": "9 June 2026"
+    },
+    {
+     "name": "Entrackr weekly, 8 to 13 June",
+     "url": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-june-8-june-13-12033344",
+     "date": "13 June 2026"
+    },
+    {
+     "name": "Inc42 weekly, 8 to 12 June",
+     "url": "https://inc42.com/buzz/from-gps-renewables-to-equal-ai-indian-startups-raised-243-mn-this-week/",
+     "date": "13 June 2026"
+    }
+   ],
+   "valuation": "Not disclosed for this round. About ₹587 crore after its previous round in 2024.",
+   "valuationKnown": false,
+   "india": "Bengaluru headquarters",
+   "call": "Should have looked closer",
+   "confidence": "Medium",
+   "fit": "Strong",
+   "reason": "An approved CAR-T therapy already on sale, at the right stage and in the priority sector. Patient numbers and price are undisclosed.",
+   "action": "Speak to two treating hospitals about demand and turnaround time.",
+   "relationship": "Unknown",
+   "status": "Pending review",
+   "watch": true,
+   "ratings": {
+    "team": [
+     4,
+     "Founders include a proven biotech builder and a cell therapy scientist"
+    ],
+    "product": [
+     4,
+     "Approved therapy for non-Hodgkin lymphoma"
+    ],
+    "traction": [
+     3,
+     "On sale; patient volumes not disclosed"
+    ],
+    "regulation": [
+     4,
+     "Indian approval achieved; overseas approvals still ahead"
+    ],
+    "mandate": [
+     3,
+     "Healthcare, Series B; ownership unknown without a price"
+    ]
+   },
+   "score": 73.3,
+   "coverage": 60,
+   "amountNote": "Reported as \"₹100 crore\" or \"over ₹100 crore\"",
+   "thesis": "One of few deals this period with regulatory approval behind it. The new money funds manufacturing and expansion beyond India.",
+   "risks": [
+    "Making cell therapy for each patient is costly and hard to scale",
+    "Affordability and insurance cover may limit patient numbers",
+    "Expansion abroad needs further approvals"
+   ],
+   "questions": [
+    "How many patients have been treated and paid?",
+    "What does each treatment cost to make, and how often does a batch fail?",
+    "How long does the cash last?"
+   ],
+   "change": "Strong paid patient growth at a price near the 2024 valuation could make this a missed deal. Weak unit cost would move it to a pass.",
+   "quality": "Strongest evidence in the healthcare group.",
+   "economics": "Unknown. The 2024 valuation is only a reference point.",
+   "companyId": "C-immuneel-therapeutics",
+   "updated": "2026-12-23"
+  },
+  "D-202606-rekise-seed": {
+   "company": "Rekise Marine",
+   "business": "Autonomous ships and submarines for defence and survey",
+   "sector": "Deep tech",
+   "stage": "Seed",
+   "type": "Equity",
+   "date": "2026-06-12",
+   "amount": 9.7,
+   "currency": "USD m",
+   "usd": 9.7,
+   "investors": "Accel, NKSquared, Sameer Brij Verma, Sandeep Singhal, Industrial47, Singularity AMC",
+   "sources": [
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/companies/start-ups/rekise-marine-raises-9-7-mn-led-by-nikhil-kamath-s-firm-and-accel-126061200902_1.html",
+     "date": "12 June 2026"
+    },
+    {
+     "name": "Wiretel, product status from the release",
+     "url": "https://wiretel.in/rekise-marine-raises-9-7-mn-led-by-nikhil-kamaths-firm-and-accel-start-ups/",
+     "date": "12 June 2026"
+    },
+    {
+     "name": "CEO Vine, earlier funding and Navy programme",
+     "url": "https://www.ceovine.com/rekise-marine-secures-9-7-mn-seed-funding-led-by-accel-and-nksquared",
+     "date": "12 June 2026"
+    },
+    {
+     "name": "Head and Tale, founders",
+     "url": "https://theheadandtale.com/ai-emerging-tech/rekise-marine-raises-seed-funding-led-by-accel-nksquared/",
+     "date": "12 June 2026"
+    },
+    {
+     "name": "Entrackr weekly, 8 to 13 June",
+     "url": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-june-8-june-13-12033344",
+     "date": "13 June 2026"
+    },
+    {
+     "name": "Inc42 weekly, 8 to 12 June",
+     "url": "https://inc42.com/buzz/from-gps-renewables-to-equal-ai-indian-startups-raised-243-mn-this-week/",
+     "date": "13 June 2026"
+    }
+   ],
+   "valuation": "Not disclosed",
+   "valuationKnown": false,
+   "india": "Bengaluru headquarters",
+   "call": "Should have looked closer",
+   "confidence": "Medium",
+   "fit": "Strong",
+   "reason": "A seed-stage defence robotics company that says it has already delivered a vessel. Order value and price are undisclosed.",
+   "action": "Map live maritime autonomy companies now, starting with this one, before its next round.",
+   "relationship": "Unknown",
+   "status": "Pending review",
+   "watch": true,
+   "ratings": {
+    "team": [
+     4,
+     "A naval architect and a retired Rear Admiral founded the company"
+    ],
+    "product": [
+     3,
+     "One vessel delivered and one through open-sea trials, per the company"
+    ],
+    "traction": [
+     3,
+     "Delivery made; order value not disclosed"
+    ],
+    "market": [
+     3,
+     "Navy programme shows real interest; purchase volumes unknown"
+    ],
+    "regulation": [
+     3,
+     "Working in a formal Navy programme; main trials ahead"
+    ],
+    "mandate": [
+     3,
+     "Seed-stage Indian deep tech; ownership unknown without a price"
+    ]
+   },
+   "score": 64.0,
+   "coverage": 75,
+   "thesis": "One vessel is delivered, another has completed open-sea trials and a large underwater vehicle is in a Navy innovation programme. That is unusual progress for a seed round.",
+   "risks": [
+    "One dominant customer with long buying cycles",
+    "Development programmes may not become production orders",
+    "Sea trials of the main underwater vehicle are still ahead"
+   ],
+   "questions": [
+    "What are signed orders worth, separate from development grants?",
+    "What did investors pay?",
+    "What happens if the Navy delays its next decision?"
+   ],
+   "change": "A signed production order at a reasonable seed price would make this a clear miss.",
+   "quality": "Credible for seed, with real hardware at sea.",
+   "economics": "Unknown. No valuation disclosed.",
+   "companyId": "C-rekise-marine",
+   "updated": "2026-12-23"
+  },
+  "D-202606-celebal-debt": {
+   "company": "Celebal Technologies",
+   "business": "Enterprise data and AI services",
+   "sector": "AI",
+   "stage": "Debt",
+   "type": "Debt",
+   "date": "2026-06-09",
+   "amount": 5.2,
+   "currency": "USD m",
+   "usd": 5.2,
+   "investors": "BlackSoil Capital",
+   "sources": [
+    {
+     "name": "Inc42 weekly, 8 to 12 June",
+     "url": "https://inc42.com/buzz/from-gps-renewables-to-equal-ai-indian-startups-raised-243-mn-this-week/",
+     "date": "13 June 2026"
+    },
+    {
+     "name": "Entrackr weekly, 8 to 13 June",
+     "url": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-june-8-june-13-12033344",
+     "date": "13 June 2026"
+    }
+   ],
+   "valuation": "Not applicable, debt facility",
+   "valuationKnown": true,
+   "india": "Listed as an Indian company in the roundups",
+   "call": "Right to pass",
+   "confidence": "High",
+   "fit": "Outside",
+   "reason": "Access. This was a debt facility, so there was no equity to buy. It is not a judgement on the business.",
+   "action": "Note as a lead. A company taking debt may raise equity later.",
+   "relationship": "Unknown",
+   "status": "Pending review",
+   "watch": false,
+   "score": null,
+   "coverage": 0,
+   "companyId": "C-celebal-technologies",
+   "updated": "2026-12-23"
+  },
+  "D-202606-hoola": {
+   "company": "Hoola Health",
+   "business": "In-clinic healthcare",
+   "sector": "Healthcare",
+   "stage": "Not disclosed",
+   "type": "Equity",
+   "date": "2026-06-10",
+   "amount": 5,
+   "currency": "USD m",
+   "usd": 5,
+   "investors": "Peak XV's Surge, W Health Ventures, angels",
+   "sources": [
+    {
+     "name": "Inc42 weekly, 8 to 12 June",
+     "url": "https://inc42.com/buzz/from-gps-renewables-to-equal-ai-indian-startups-raised-243-mn-this-week/",
+     "date": "13 June 2026"
+    },
+    {
+     "name": "Entrackr weekly, 8 to 13 June",
+     "url": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-june-8-june-13-12033344",
+     "date": "13 June 2026"
+    }
+   ],
+   "valuation": "Not disclosed",
+   "valuationKnown": false,
+   "india": "Listed as an Indian startup in the roundups; not independently checked",
+   "call": "Should have looked closer",
+   "confidence": "Low",
+   "fit": "Strong",
+   "reason": "Roundup evidence only. The company fits a target sector, but nothing found so far supports a decision either way.",
+   "action": "Ask for payback per clinic and repeat visit rate.",
+   "relationship": "Unknown",
+   "status": "Pending review",
+   "watch": false,
+   "score": null,
+   "coverage": 0,
+   "questions": [
+    "How long does a clinic take to pay back?",
+    "What brings patients back?"
+   ],
+   "companyId": "C-hoola-health",
+   "updated": "2026-12-23"
+  },
+  "D-202606-4basecare-B2": {
+   "company": "4baseCare",
+   "business": "Cancer gene testing and treatment-matching software",
+   "sector": "Healthcare",
+   "stage": "Series B extension",
+   "type": "Equity",
+   "date": "2026-06-11",
+   "amount": 38,
+   "currency": "INR cr",
+   "usd": 4,
+   "investors": "growX Ventures, Infosys, existing investors",
+   "sources": [
+    {
+     "name": "BW Disrupt",
+     "url": "https://www.bwdisrupt.com/article/oncology-company-4basecare-raises-additional-rs-38-cr-from-growx-ventures-existing-investors-610368",
+     "date": "11 June 2026"
+    },
+    {
+     "name": "StartupTalky daily",
+     "url": "https://startuptalky.com/news/daily-indian-funding-roundup-key-news-11-june-2026/",
+     "date": "11 June 2026"
+    },
+    {
+     "name": "Recur Club profile (used only under Learned afterwards)",
+     "url": "https://www.recurclub.com/company/4basecare-onco-solutions-private-limited",
+     "date": "about August 2026"
+    },
+    {
+     "name": "Entrackr weekly, 8 to 13 June",
+     "url": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-june-8-june-13-12033344",
+     "date": "13 June 2026"
+    },
+    {
+     "name": "Inc42 weekly, 8 to 12 June",
+     "url": "https://inc42.com/buzz/from-gps-renewables-to-equal-ai-indian-startups-raised-243-mn-this-week/",
+     "date": "13 June 2026"
+    }
+   ],
+   "valuation": "Not disclosed. One site gives ₹128 crore as the valuation, but that is the amount raised.",
+   "valuationKnown": false,
+   "india": "Bengaluru headquarters",
+   "call": "Should have looked closer",
+   "confidence": "Low",
+   "fit": "Strong",
+   "reason": "A priority-sector diagnostics company closing its Series B, but there was no usable revenue or price evidence at the time.",
+   "action": "Check the latest filed accounts before spending more time.",
+   "relationship": "Unknown",
+   "status": "Pending review",
+   "watch": false,
+   "ratings": {
+    "product": [
+     3,
+     "Commercial cancer gene panels; advantage not independently shown"
+    ],
+    "mandate": [
+     3,
+     "Healthcare, Series B; ownership unknown without a price"
+    ]
+   },
+   "score": 60.0,
+   "coverage": 25,
+   "amountNote": "Top-up. Takes the whole Series B to ₹128 crore, including ₹90 crore reported earlier in 2026, which is not counted here.",
+   "thesis": "Cancer gene testing plus Indian patient data could be hard to copy.",
+   "risks": [
+    "Hospitals may treat gene testing as a commodity",
+    "Software value is unproven against testing revenue"
+   ],
+   "questions": [
+    "How many paid tests a month, and at what price?",
+    "What share of revenue is software?"
+   ],
+   "change": "Audited revenue growth would raise confidence. A fall would point to a pass.",
+   "later": [
+    "A later profile reports FY25 operating revenue of about ₹3.12 crore, down about 74%. It was published after the period, so it did not affect the call. It weakens the case."
+   ],
+   "companyId": "C-4basecare",
+   "updated": "2026-12-23"
+  },
+  "D-202606-hypernorm-seed": {
+   "company": "HyperNorm AI",
+   "business": "Enterprise AI application",
+   "sector": "AI",
+   "stage": "Seed",
+   "type": "Equity",
+   "date": "2026-06-10",
+   "amount": 2.2,
+   "currency": "USD m",
+   "usd": 2.2,
+   "investors": "Capital 2B, SenseAI Ventures, Boundless Ventures, iOPEX Technologies, angels",
+   "sources": [
+    {
+     "name": "Inc42 weekly, 8 to 12 June",
+     "url": "https://inc42.com/buzz/from-gps-renewables-to-equal-ai-indian-startups-raised-243-mn-this-week/",
+     "date": "13 June 2026"
+    }
+   ],
+   "valuation": "Not disclosed",
+   "valuationKnown": false,
+   "india": "Listed as an Indian startup in the roundups; not independently checked",
+   "call": "Should have looked closer",
+   "confidence": "Low",
+   "fit": "Strong",
+   "reason": "Roundup evidence only. The company fits a target sector, but nothing found so far supports a decision either way.",
+   "action": "Take an introductory call. The stage and round size suit a first cheque.",
+   "relationship": "Unknown",
+   "status": "Pending review",
+   "watch": false,
+   "score": null,
+   "coverage": 0,
+   "companyId": "C-hypernorm-ai",
+   "updated": "2026-12-23"
+  },
+  "D-202606-dream-preA": {
+   "company": "Dream Aerospace",
+   "business": "Space technology",
+   "sector": "Deep tech",
+   "stage": "Pre-Series A",
+   "type": "Equity",
+   "date": "2026-06-11",
+   "amount": 1.2,
+   "currency": "USD m",
+   "usd": 1.2,
+   "investors": "247VC, Campus Angels Network, Chandigarh Angels Network",
+   "sources": [
+    {
+     "name": "Inc42 weekly, 8 to 12 June",
+     "url": "https://inc42.com/buzz/from-gps-renewables-to-equal-ai-indian-startups-raised-243-mn-this-week/",
+     "date": "13 June 2026"
+    },
+    {
+     "name": "Founders Day deep tech tracker",
+     "url": "https://www.foundersday.co/india-startup-funding-for-series-a-deals/india-deeptech-startups-series-a",
+     "date": "undated page"
+    }
+   ],
+   "valuation": "Not disclosed",
+   "valuationKnown": false,
+   "india": "Listed as an Indian startup in the roundups; not independently checked",
+   "call": "Should have looked closer",
+   "confidence": "Low",
+   "fit": "Strong",
+   "reason": "Roundup evidence only. The company fits a target sector, but nothing found so far supports a decision either way.",
+   "action": "Ask what has been tested in flight or qualified by a customer.",
+   "relationship": "Unknown",
+   "status": "Pending review",
+   "watch": false,
+   "score": null,
+   "coverage": 0,
+   "dateNote": "Another tracker gives 13 June",
+   "companyId": "C-dream-aerospace",
+   "updated": "2026-12-23"
+  },
+  "D-202606-integra-preA": {
+   "company": "Integra Robotics",
+   "business": "Defence robotics",
+   "sector": "Deep tech",
+   "stage": "Pre-Series A",
+   "type": "Equity",
+   "date": "2026-06-09",
+   "amount": 1.1,
+   "currency": "USD m",
+   "usd": 1.1,
+   "investors": "Finvolve, India Accelerator, GrowthCap Venture Fund",
+   "sources": [
+    {
+     "name": "Inc42 weekly, 8 to 12 June",
+     "url": "https://inc42.com/buzz/from-gps-renewables-to-equal-ai-indian-startups-raised-243-mn-this-week/",
+     "date": "13 June 2026"
+    },
+    {
+     "name": "Founders Day deep tech tracker",
+     "url": "https://www.foundersday.co/india-startup-funding-for-series-a-deals/india-deeptech-startups-series-a",
+     "date": "undated page"
+    }
+   ],
+   "valuation": "Not disclosed",
+   "valuationKnown": false,
+   "india": "Listed as an Indian startup in the roundups; not independently checked",
+   "call": "Should have looked closer",
+   "confidence": "Low",
+   "fit": "Strong",
+   "reason": "Roundup evidence only. The company fits a target sector, but nothing found so far supports a decision either way.",
+   "action": "Ask for signed orders, separate from trials.",
+   "relationship": "Unknown",
+   "status": "Pending review",
+   "watch": false,
+   "score": null,
+   "coverage": 0,
+   "dateNote": "Another tracker gives 10 June",
+   "companyId": "C-integra-robotics",
+   "updated": "2026-12-23"
+  },
+  "D-202606-biodimension": {
+   "company": "Biodimension",
+   "business": "Life sciences",
+   "sector": "Healthcare",
+   "stage": "Not disclosed",
+   "type": "Equity",
+   "date": "2026-06-11",
+   "amount": 0.841,
+   "currency": "USD m",
+   "usd": 0.841,
+   "investors": "Indian Angel Network, Campus Angels Network, Sampath Srisailam",
+   "sources": [
+    {
+     "name": "Inc42 weekly, 8 to 12 June",
+     "url": "https://inc42.com/buzz/from-gps-renewables-to-equal-ai-indian-startups-raised-243-mn-this-week/",
+     "date": "13 June 2026"
+    }
+   ],
+   "valuation": "Not disclosed",
+   "valuationKnown": false,
+   "india": "Listed as an Indian startup in the roundups; not independently checked",
+   "call": "Should have looked closer",
+   "confidence": "Low",
+   "fit": "Partial",
+   "reason": "Roundup evidence only. The company fits a target sector, but nothing found so far supports a decision either way.",
+   "action": "Watch for the next round. This one was below the minimum cheque.",
+   "relationship": "Unknown",
+   "status": "Pending review",
+   "watch": false,
+   "score": null,
+   "coverage": 0,
+   "companyId": "C-biodimension",
+   "updated": "2026-12-23"
+  },
+  "D-202606-estro-seed": {
+   "company": "Estro Tech Robotics",
+   "business": "Robotics hardware",
+   "sector": "Deep tech",
+   "stage": "Seed",
+   "type": "Equity",
+   "date": "2026-06-05",
+   "amount": 0.105,
+   "currency": "USD m",
+   "usd": 0.105,
+   "investors": "Genrobotics",
+   "sources": [
+    {
+     "name": "BSA roundup, 1 to 6 June (lists Inc42 and YourStory as its sources)",
+     "url": "https://www.bhavyasharmaandassociates.com/weekly-funding-roundup-1-june-6-june-2026-indian-startups/",
+     "date": "undated page, covers 1 to 5 June"
+    }
+   ],
+   "valuation": "Not disclosed",
+   "valuationKnown": false,
+   "india": "Listed as an Indian startup in the roundups; not independently checked",
+   "call": "Should have looked closer",
+   "confidence": "Low",
+   "fit": "Partial",
+   "reason": "Roundup evidence only. The company fits a target sector, but nothing found so far supports a decision either way.",
+   "action": "Watch only. This round was far below the minimum cheque.",
+   "relationship": "Unknown",
+   "status": "Pending review",
+   "watch": false,
+   "score": null,
+   "coverage": 0,
+   "companyId": "C-estro-tech-robotics",
+   "updated": "2026-12-23"
+  },
+  "D-202606-medielaj": {
+   "company": "MediElaj",
+   "business": "Healthtech and diagnostics",
+   "sector": "Healthcare",
+   "stage": "Not disclosed",
+   "type": "Equity",
+   "date": "2026-06-01",
+   "amount": 0.1,
+   "currency": "USD m",
+   "usd": 0.1,
+   "investors": "Not disclosed",
+   "sources": [
+    {
+     "name": "BSA roundup, 1 to 6 June (lists Inc42 and YourStory as its sources)",
+     "url": "https://www.bhavyasharmaandassociates.com/weekly-funding-roundup-1-june-6-june-2026-indian-startups/",
+     "date": "undated page, covers 1 to 5 June"
+    }
+   ],
+   "valuation": "Not disclosed",
+   "valuationKnown": false,
+   "india": "Listed as an Indian startup in the roundups; not independently checked",
+   "call": "Should have looked closer",
+   "confidence": "Low",
+   "fit": "Partial",
+   "reason": "Roundup evidence only. The company fits a target sector, but nothing found so far supports a decision either way.",
+   "action": "Watch only. This round was far below the minimum cheque.",
+   "relationship": "Unknown",
+   "status": "Pending review",
+   "watch": false,
+   "score": null,
+   "coverage": 0,
+   "companyId": "C-medielaj",
+   "updated": "2026-12-23"
+  },
+  "D-202606-intercosmos": {
+   "company": "InterCosmos",
+   "business": "Space technology",
+   "sector": "Deep tech",
+   "stage": "Not disclosed",
+   "type": "Equity",
+   "date": "2026-06-01",
+   "amount": null,
+   "currency": "USD m",
+   "investors": "a99 VC",
+   "sources": [
+    {
+     "name": "BSA roundup, 1 to 6 June (lists Inc42 and YourStory as its sources)",
+     "url": "https://www.bhavyasharmaandassociates.com/weekly-funding-roundup-1-june-6-june-2026-indian-startups/",
+     "date": "undated page, covers 1 to 5 June"
+    }
+   ],
+   "valuation": "Not disclosed",
+   "valuationKnown": false,
+   "india": "Listed as an Indian startup in the roundups; not independently checked",
+   "call": "Should have looked closer",
+   "confidence": "Low",
+   "fit": "Partial",
+   "reason": "Roundup evidence only. The company fits a target sector, but nothing found so far supports a decision either way.",
+   "action": "Find out what it builds before deciding.",
+   "relationship": "Unknown",
+   "status": "Pending review",
+   "watch": false,
+   "score": null,
+   "coverage": 0,
+   "companyId": "C-intercosmos",
+   "updated": "2026-12-23"
+  },
+  "D-202606-gps-C": {
+   "company": "GPS Renewables",
+   "business": "Renewable fuels and biogas",
+   "sector": "Deep tech",
+   "stage": "Series C",
+   "type": "Equity",
+   "date": "2026-06-08",
+   "amount": 635,
+   "currency": "INR cr",
+   "usd": 66.4,
+   "investors": "Sojitz Corporation, PixelSky Capital, Spectrum Impact",
+   "sources": [
+    {
+     "name": "Entrackr weekly, 8 to 13 June",
+     "url": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-june-8-june-13-12033344",
+     "date": "13 June 2026"
+    },
+    {
+     "name": "Inc42 weekly, 8 to 12 June",
+     "url": "https://inc42.com/buzz/from-gps-renewables-to-equal-ai-indian-startups-raised-243-mn-this-week/",
+     "date": "13 June 2026"
+    }
+   ],
+   "valuation": "Not disclosed",
+   "valuationKnown": false,
+   "india": "Listed as an Indian startup in the roundups; not independently checked",
+   "call": "Right to pass",
+   "confidence": "Medium",
+   "fit": "Outside",
+   "reason": "Mandate. At US$66.4m, even the largest US$5m cheque could own no more than 7.5%, below the 8% minimum.",
+   "action": "No action under the current criteria.",
+   "relationship": "Unknown",
+   "status": "Pending review",
+   "watch": false,
+   "score": null,
+   "coverage": 0,
+   "thesis": "Strong strategic interest in Indian renewable fuels.",
+   "risks": [
+    "The ownership limit assumes all of the round was new money; that split was not reported"
+   ],
+   "change": "A larger cheque or lower ownership minimum would reopen it.",
+   "companyId": "C-gps-renewables",
+   "updated": "2026-12-23"
+  },
+  "D-202606-byteband-acq": {
+   "company": "Byte Band Technologies",
+   "business": "AI-focused education technology",
+   "sector": "AI",
+   "stage": "Acquisition",
+   "type": "Acquisition",
+   "date": "2026-06-06",
+   "amount": null,
+   "currency": "INR cr",
+   "investors": "Apartment Eleven Eleven",
+   "sources": [
+    {
+     "name": "Entrackr weekly, 1 to 6 June",
+     "url": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-june-1-june-6-12007025",
+     "date": "6 June 2026"
+    }
+   ],
+   "valuation": "Not disclosed",
+   "valuationKnown": false,
+   "india": "Listed as an Indian startup in the roundups; not independently checked",
+   "call": "Right to pass",
+   "confidence": "Medium",
+   "fit": "Outside",
+   "reason": "Access. The company was acquired, so no minority stake was on offer. Whether it was investable earlier is unknown.",
+   "action": "No action.",
+   "relationship": "Unknown",
+   "status": "Pending review",
+   "watch": false,
+   "score": null,
+   "coverage": 0,
+   "dateNote": "Week of 1 to 6 June, day not given",
+   "companyId": "C-byte-band-technologies",
+   "updated": "2026-12-23"
+  },
+  "D-202606-sarvam-B": {
+   "company": "Sarvam AI",
+   "business": "Indian language models and AI platform",
+   "sector": "AI",
+   "stage": "Series B",
+   "type": "Equity",
+   "date": "2026-06-15",
+   "amount": 234,
+   "currency": "USD m",
+   "usd": 234,
+   "investors": "HCLTech, Bessemer Venture Partners, Khosla Ventures, Peak XV Partners",
+   "sources": [
+    {
+     "name": "Entrackr weekly, 15 to 20 June",
+     "url": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-june-15-june-20-12056007",
+     "date": "20 June 2026"
+    },
+    {
+     "name": "Indian Startup News, 15 to 20 June",
+     "url": "https://indianstartupnews.com/funding/indian-startups-raised-over-469-million-from-june-15-to-june-20-2026-ai-startup-sarvam-tops-the-list-12060271",
+     "date": "21 June 2026"
+    },
+    {
+     "name": "Newskart, 15 to 21 June",
+     "url": "https://www.newskart.com/india-startup-funding-update-june-15-to-june-21-2026-ai-and-climate-deals-lead-a-busy-week/",
+     "date": "June 2026"
+    },
+    {
+     "name": "Inc42 weekly, 13 to 19 June",
+     "url": "https://inc42.com/buzz/from-sarvam-to-influish-indian-startups-raised-426-mn-this-week/",
+     "date": "June 2026"
+    }
+   ],
+   "valuation": "US$1.5 billion after the round",
+   "valuationKnown": true,
+   "india": "Bengaluru headquarters",
+   "call": "Right to pass",
+   "confidence": "High",
+   "fit": "Outside",
+   "reason": "Mandate. At a US$1.5 billion valuation, a US$5m cheque buys about 0.3%, against an 8% minimum.",
+   "action": "Track it as a supplier and future buyer of smaller AI companies.",
+   "relationship": "Unknown",
+   "status": "Pending review",
+   "watch": false,
+   "score": null,
+   "coverage": 0,
+   "amountNote": "First close of a planned US$300m",
+   "companyId": "C-sarvam-ai",
+   "updated": "2026-12-26",
+   "postUsd": 1500
+  },
+  "D-202606-pramaana-seed": {
+   "company": "Pramaana Labs",
+   "business": "Checks that AI output is correct",
+   "sector": "AI",
+   "stage": "Seed",
+   "type": "Equity",
+   "date": "2026-06-17",
+   "amount": 27,
+   "currency": "USD m",
+   "usd": 27,
+   "investors": "Khosla Ventures, Accel, BoldCap, Nexus Venture Partners, Premji Invest, Unbound",
+   "sources": [
+    {
+     "name": "Entrackr weekly, 15 to 20 June",
+     "url": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-june-15-june-20-12056007",
+     "date": "20 June 2026"
+    },
+    {
+     "name": "Newskart, 15 to 21 June",
+     "url": "https://www.newskart.com/india-startup-funding-update-june-15-to-june-21-2026-ai-and-climate-deals-lead-a-busy-week/",
+     "date": "June 2026"
+    },
+    {
+     "name": "Inc42 weekly, 13 to 19 June",
+     "url": "https://inc42.com/buzz/from-sarvam-to-influish-indian-startups-raised-426-mn-this-week/",
+     "date": "June 2026"
+    }
+   ],
+   "valuation": "Not disclosed",
+   "valuationKnown": false,
+   "india": "Listed as an Indian startup in the roundups; not independently checked",
+   "call": "Should have looked closer",
+   "confidence": "Low",
+   "fit": "Partial",
+   "reason": "Relevant enterprise AI at seed, but US$27m is large for this cheque size and the price is undisclosed.",
+   "action": "Confirm the size of the India team, then ask for the valuation.",
+   "relationship": "Unknown",
+   "status": "Pending review",
+   "watch": false,
+   "score": null,
+   "coverage": 0,
+   "companyId": "C-pramaana-labs",
+   "updated": "2026-12-26"
+  },
+  "D-202606-contravault-preA": {
+   "company": "ContraVault AI",
+   "business": "AI for procurement and contracts",
+   "sector": "AI",
+   "stage": "Pre-Series A",
+   "type": "Equity",
+   "date": "2026-06-16",
+   "amount": 3.1,
+   "currency": "USD m",
+   "usd": 3.1,
+   "investors": "Chiratae Ventures, Titan Capital Winners Fund",
+   "sources": [
+    {
+     "name": "Entrackr weekly, 15 to 20 June",
+     "url": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-june-15-june-20-12056007",
+     "date": "20 June 2026"
+    },
+    {
+     "name": "Lapaas Voice, late June roundup",
+     "url": "https://voice.lapaas.com/indian-startup-funding-roundup-late-june/",
+     "date": "about 23 June 2026"
+    },
+    {
+     "name": "Inc42 weekly, 13 to 19 June",
+     "url": "https://inc42.com/buzz/from-sarvam-to-influish-indian-startups-raised-426-mn-this-week/",
+     "date": "June 2026"
+    },
+    {
+     "name": "YourStory daily, 16 June",
+     "url": "https://yourstory.com/2026/06/startup-news-and-updates-daily-roundup-june-16-2026",
+     "date": "16 June 2026"
+    }
+   ],
+   "valuation": "Not disclosed",
+   "valuationKnown": false,
+   "india": "Listed as an Indian startup in the roundups; not independently checked",
+   "call": "Should have looked closer",
+   "confidence": "Low",
+   "fit": "Strong",
+   "reason": "Enterprise workflow AI, with a round that suits the cheque size. No customer or price evidence yet.",
+   "action": "Take an introductory call and ask for paid renewals.",
+   "relationship": "Unknown",
+   "status": "Pending review",
+   "watch": true,
+   "score": null,
+   "coverage": 0,
+   "companyId": "C-contravault-ai",
+   "updated": "2026-12-26"
+  },
+  "D-202606-autovrse": {
+   "company": "AutoVRse",
+   "business": "Industrial AI training and transformation",
+   "sector": "AI",
+   "stage": "Not disclosed",
+   "type": "Equity",
+   "date": "2026-06-15",
+   "amount": 2.4,
+   "currency": "USD m",
+   "usd": 2.4,
+   "investors": "Singularity AMC, Lumikai",
+   "sources": [
+    {
+     "name": "Indian Startup News, 15 to 20 June",
+     "url": "https://indianstartupnews.com/funding/indian-startups-raised-over-469-million-from-june-15-to-june-20-2026-ai-startup-sarvam-tops-the-list-12060271",
+     "date": "21 June 2026"
+    },
+    {
+     "name": "Entrackr weekly, 15 to 20 June",
+     "url": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-june-15-june-20-12056007",
+     "date": "20 June 2026"
+    },
+    {
+     "name": "Founders Day deep tech tracker",
+     "url": "https://www.foundersday.co/india-startup-funding-for-series-a-deals/india-deeptech-startups-series-a",
+     "date": "undated page"
+    },
+    {
+     "name": "Inc42 weekly, 13 to 19 June",
+     "url": "https://inc42.com/buzz/from-sarvam-to-influish-indian-startups-raised-426-mn-this-week/",
+     "date": "June 2026"
+    }
+   ],
+   "valuation": "Not disclosed",
+   "valuationKnown": false,
+   "india": "Listed as an Indian startup in the roundups; not independently checked",
+   "call": "Should have looked closer",
+   "confidence": "Low",
+   "fit": "Strong",
+   "reason": "Roundup evidence only. The company fits a target sector, but nothing found so far supports a decision either way.",
+   "action": "Ask how many factories renewed.",
+   "relationship": "Unknown",
+   "status": "Pending review",
+   "watch": false,
+   "score": null,
+   "coverage": 0,
+   "companyId": "C-autovrse",
+   "updated": "2026-12-26",
+   "dateNote": "Another roundup gives 16 June"
+  },
+  "D-202606-maya-seed": {
+   "company": "Maya Research",
+   "business": "AI research and models",
+   "sector": "AI",
+   "stage": "Seed",
+   "type": "Equity",
+   "date": "2026-06-20",
+   "amount": 1.9,
+   "currency": "USD m",
+   "usd": 1.9,
+   "investors": "Not disclosed",
+   "sources": [
+    {
+     "name": "Indian Startup News, 15 to 20 June",
+     "url": "https://indianstartupnews.com/funding/indian-startups-raised-over-469-million-from-june-15-to-june-20-2026-ai-startup-sarvam-tops-the-list-12060271",
+     "date": "21 June 2026"
+    },
+    {
+     "name": "Entrackr weekly, 15 to 20 June",
+     "url": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-june-15-june-20-12056007",
+     "date": "20 June 2026"
+    }
+   ],
+   "valuation": "Not disclosed",
+   "valuationKnown": false,
+   "india": "Listed as an Indian startup in the roundups; not independently checked",
+   "call": "Should have looked closer",
+   "confidence": "Low",
+   "fit": "Partial",
+   "reason": "Roundup evidence only. The company fits a target sector, but nothing found so far supports a decision either way.",
+   "action": "Find out what customers pay for.",
+   "relationship": "Unknown",
+   "status": "Pending review",
+   "watch": false,
+   "score": null,
+   "coverage": 0,
+   "dateNote": "Week of 15 to 20 June, day not given",
+   "companyId": "C-maya-research",
+   "updated": "2026-12-23"
+  },
+  "D-202606-ihld": {
+   "company": "IHLD MedTech",
+   "business": "Medical technology",
+   "sector": "Healthcare",
+   "stage": "Strategic",
+   "type": "Strategic",
+   "date": "2026-06-20",
+   "amount": 3,
+   "currency": "USD m",
+   "usd": 3,
+   "investors": "UltraGreen.ai",
+   "sources": [
+    {
+     "name": "Entrackr weekly, 15 to 20 June",
+     "url": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-june-15-june-20-12056007",
+     "date": "20 June 2026"
+    }
+   ],
+   "valuation": "Not disclosed",
+   "valuationKnown": false,
+   "india": "Listed as an Indian startup in the roundups; not independently checked",
+   "call": "Should have looked closer",
+   "confidence": "Low",
+   "fit": "Partial",
+   "reason": "Roundup evidence only. The company fits a target sector, but nothing found so far supports a decision either way.",
+   "action": "Ask what rights the strategic investor received.",
+   "relationship": "Unknown",
+   "status": "Pending review",
+   "watch": false,
+   "score": null,
+   "coverage": 0,
+   "dateNote": "Week of 15 to 20 June, day not given",
+   "amountNote": "Initial commitment",
+   "companyId": "C-ihld-medtech",
+   "updated": "2026-12-23"
+  },
+  "D-202606-zumutor": {
+   "company": "Zumutor Biologics",
+   "business": "Antibody biotech",
+   "sector": "Healthcare",
+   "stage": "Series B",
+   "type": "Equity",
+   "date": "2026-06-13",
+   "amount": 7.3,
+   "currency": "USD m",
+   "investors": "Accel, Bharat Innovation Fund, Premji Invest, Ashish Kacholia, Raj Dandu",
+   "sources": [
+    {
+     "name": "Entrackr weekly, 15 to 20 June",
+     "url": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-june-15-june-20-12056007",
+     "date": "20 June 2026"
+    },
+    {
+     "name": "Inc42 weekly, 13 to 19 June",
+     "url": "https://inc42.com/buzz/from-sarvam-to-influish-indian-startups-raised-426-mn-this-week/",
+     "date": "June 2026"
+    }
+   ],
+   "valuation": "Not disclosed",
+   "valuationKnown": false,
+   "india": "Listed as an Indian startup in the roundups; not independently checked",
+   "call": "Should have looked closer",
+   "confidence": "Low",
+   "fit": "Strong",
+   "reason": "Priority-sector biotech at Series B with known investors. Clinical stage, price and new-money split were not found.",
+   "action": "Find the clinical stage and how much of the round was new money.",
+   "relationship": "Unknown",
+   "status": "Pending review",
+   "watch": false,
+   "score": null,
+   "coverage": 0,
+   "dateNote": "Another roundup lists it in the week of 15 to 20 June",
+   "companyId": "C-zumutor-biologics",
+   "updated": "2026-12-26",
+   "usd": 7.3,
+   "mixed": true,
+   "amountNote": "Mix of new shares and secondary sales; split not disclosed",
+   "questions": [
+    "Which programme is most advanced, and in what trial stage?",
+    "How much of the round was new money?"
+   ]
+  },
+  "D-202606-trackersuite-preA": {
+   "company": "TrackerSuite AI",
+   "business": "Business automation",
+   "sector": "AI",
+   "stage": "Pre-Series A",
+   "type": "Equity",
+   "date": "2026-06-16",
+   "amount": 6,
+   "currency": "INR cr",
+   "investors": "UAE family office, Pontaq.VC, Shubhan Ventures, Candle Advisors",
+   "sources": [
+    {
+     "name": "Lapaas Voice, late June roundup",
+     "url": "https://voice.lapaas.com/indian-startup-funding-roundup-late-june/",
+     "date": "about 23 June 2026"
+    },
+    {
+     "name": "Inc42 weekly, 13 to 19 June",
+     "url": "https://inc42.com/buzz/from-sarvam-to-influish-indian-startups-raised-426-mn-this-week/",
+     "date": "June 2026"
+    },
+    {
+     "name": "YourStory daily, 16 June",
+     "url": "https://yourstory.com/2026/06/startup-news-and-updates-daily-roundup-june-16-2026",
+     "date": "16 June 2026"
+    }
+   ],
+   "valuation": "Not disclosed",
+   "valuationKnown": false,
+   "india": "Listed as an Indian startup in the roundups; not independently checked",
+   "call": "Should have looked closer",
+   "confidence": "Low",
+   "fit": "Partial",
+   "reason": "Roundup evidence only. The company fits a target sector, but nothing found so far supports a decision either way.",
+   "action": "Ask for paid renewals. The round was below the minimum cheque.",
+   "relationship": "Unknown",
+   "status": "Pending review",
+   "watch": false,
+   "score": null,
+   "coverage": 0,
+   "companyId": "C-trackersuite-ai",
+   "updated": "2026-12-26",
+   "usd": 0.635
+  },
+  "D-202606-justai-A": {
+   "company": "JustAI",
+   "business": "AI marketing agents",
+   "sector": "AI",
+   "stage": "Series A",
+   "type": "Equity",
+   "date": "2026-06-25",
+   "amount": 17,
+   "currency": "USD m",
+   "usd": 17,
+   "investors": "Base10, Y Combinator, Peak XV Partners, Dharmesh Shah",
+   "sources": [
+    {
+     "name": "Inc42 weekly, 21 to 26 June",
+     "url": "https://inc42.com/buzz/from-cred-to-square-yards-indian-startups-raised-1-1-bn-this-week/",
+     "date": "27 June 2026"
+    },
+    {
+     "name": "Indian Startup News, 22 to 27 June",
+     "url": "https://indianstartupnews.com/funding/indian-startups-raised-over-108-billion-from-june-22-to-june-27-2026-fintech-unicorn-cred-tops-the-list-12115217",
+     "date": "28 June 2026"
+    }
+   ],
+   "valuation": "Not disclosed",
+   "valuationKnown": false,
+   "india": "Listed as an Indian startup in the roundups; not independently checked",
+   "call": "Should have looked closer",
+   "confidence": "Low",
+   "fit": "Partial",
+   "reason": "Roundup evidence only. The company fits a target sector, but nothing found so far supports a decision either way.",
+   "action": "Confirm the size of the India operation first.",
+   "relationship": "Unknown",
+   "status": "Pending review",
+   "watch": false,
+   "score": null,
+   "coverage": 0,
+   "companyId": "C-justai",
+   "updated": "2026-12-23"
+  },
+  "D-202606-superliving-A": {
+   "company": "SuperLiving",
+   "business": "Preventive health platform",
+   "sector": "Healthcare",
+   "stage": "Series A",
+   "type": "Equity",
+   "date": "2026-06-25",
+   "amount": 7,
+   "currency": "USD m",
+   "usd": 7,
+   "investors": "Lightspeed, Kae Capital, All In Capital",
+   "sources": [
+    {
+     "name": "Inc42 weekly, 21 to 26 June",
+     "url": "https://inc42.com/buzz/from-cred-to-square-yards-indian-startups-raised-1-1-bn-this-week/",
+     "date": "27 June 2026"
+    }
+   ],
+   "valuation": "Not disclosed",
+   "valuationKnown": false,
+   "india": "Listed as an Indian startup in the roundups; not independently checked",
+   "call": "Should have looked closer",
+   "confidence": "Low",
+   "fit": "Partial",
+   "reason": "Roundup evidence only. The company fits a target sector, but nothing found so far supports a decision either way.",
+   "action": "Ask for six-month paid retention.",
+   "relationship": "Unknown",
+   "status": "Pending review",
+   "watch": false,
+   "score": null,
+   "coverage": 0,
+   "companyId": "C-superliving",
+   "updated": "2026-12-23"
+  },
+  "D-202606-qosmic-seed": {
+   "company": "QOSMIC",
+   "business": "Laser communication for satellites",
+   "sector": "Deep tech",
+   "stage": "Seed",
+   "type": "Equity",
+   "date": "2026-06-24",
+   "amount": 3.3,
+   "currency": "USD m",
+   "usd": 3.3,
+   "investors": "Accel, Prosus, South Park Commons, ARTPARK, Manish Jain",
+   "sources": [
+    {
+     "name": "Inc42 weekly, 21 to 26 June",
+     "url": "https://inc42.com/buzz/from-cred-to-square-yards-indian-startups-raised-1-1-bn-this-week/",
+     "date": "27 June 2026"
+    },
+    {
+     "name": "Entrackr weekly, 22 to 27 June",
+     "url": "https://entrackr.com/report/weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-june-22-june-27-12110860",
+     "date": "27 June 2026"
+    },
+    {
+     "name": "The Deep Tech",
+     "url": "https://thedeeptech.in/stories",
+     "date": "26 June 2026"
+    }
+   ],
+   "valuation": "Not disclosed",
+   "valuationKnown": false,
+   "india": "Bengaluru headquarters",
+   "call": "Should have looked closer",
+   "confidence": "Low",
+   "fit": "Strong",
+   "reason": "Seed-stage Indian deep tech in space communications, with a round that suits the cheque size. No test results or price found.",
+   "action": "Take an introductory call and ask for link test results.",
+   "relationship": "Unknown",
+   "status": "Pending review",
+   "watch": true,
+   "score": null,
+   "coverage": 0,
+   "companyId": "C-qosmic",
+   "updated": "2026-12-23"
+  },
+  "D-202606-ikin-preA": {
+   "company": "Ikin Global",
+   "business": "Connected hardware",
+   "sector": "Deep tech",
+   "stage": "Pre-Series A",
+   "type": "Equity",
+   "date": "2026-06-24",
+   "amount": 2,
+   "currency": "USD m",
+   "usd": 2,
+   "investors": "Unicorn India Ventures, Callapina Capital, AWE Funds",
+   "sources": [
+    {
+     "name": "Inc42 weekly, 21 to 26 June",
+     "url": "https://inc42.com/buzz/from-cred-to-square-yards-indian-startups-raised-1-1-bn-this-week/",
+     "date": "27 June 2026"
+    }
+   ],
+   "valuation": "Not disclosed",
+   "valuationKnown": false,
+   "india": "Listed as an Indian startup in the roundups; not independently checked",
+   "call": "Should have looked closer",
+   "confidence": "Low",
+   "fit": "Partial",
+   "reason": "Roundup evidence only. The company fits a target sector, but nothing found so far supports a decision either way.",
+   "action": "Check whether the hardware is proprietary.",
+   "relationship": "Unknown",
+   "status": "Pending review",
+   "watch": false,
+   "score": null,
+   "coverage": 0,
+   "companyId": "C-ikin-global",
+   "updated": "2026-12-23"
+  },
+  "D-202606-sherlocks-pre": {
+   "company": "Sherlocks AI",
+   "business": "Business AI application",
+   "sector": "AI",
+   "stage": "Pre-seed",
+   "type": "Equity",
+   "date": "2026-06-23",
+   "amount": 0.795,
+   "currency": "USD m",
+   "usd": 0.795,
+   "investors": "SenseAI Ventures, Uppekha",
+   "sources": [
+    {
+     "name": "Inc42 weekly, 21 to 26 June",
+     "url": "https://inc42.com/buzz/from-cred-to-square-yards-indian-startups-raised-1-1-bn-this-week/",
+     "date": "27 June 2026"
+    }
+   ],
+   "valuation": "Not disclosed",
+   "valuationKnown": false,
+   "india": "Listed as an Indian startup in the roundups; not independently checked",
+   "call": "Should have looked closer",
+   "confidence": "Low",
+   "fit": "Partial",
+   "reason": "Roundup evidence only. The company fits a target sector, but nothing found so far supports a decision either way.",
+   "action": "Watch for the seed round. This one was below the minimum cheque.",
+   "relationship": "Unknown",
+   "status": "Pending review",
+   "watch": false,
+   "score": null,
+   "coverage": 0,
+   "companyId": "C-sherlocks-ai",
+   "updated": "2026-12-23"
+  },
+  "D-202606-innovcare-acq": {
+   "company": "Innovcare Lifesciences",
+   "business": "Branded healthcare products",
+   "sector": "Healthcare",
+   "stage": "Acquisition",
+   "type": "Acquisition",
+   "date": "2026-06-20",
+   "amount": 271.2,
+   "currency": "INR cr",
+   "usd": 28.7,
+   "investors": "Sun Pharma",
+   "sources": [
+    {
+     "name": "PharmaTutor, exchange filing",
+     "url": "https://www.pharmatutor.org/pharma-news/2026/sun-pharma-expands-healthcare-portfolio-with-271-crore-acquisition-of-innovcare-lifesciences",
+     "date": "23 June 2026"
+    },
+    {
+     "name": "Greencross, all-cash terms",
+     "url": "https://greencrossindia.com/blog/pharma-news-monthly-june-market-sun-pharma-usfda",
+     "date": "about 1 July 2026"
+    }
+   ],
+   "valuation": "Not disclosed",
+   "valuationKnown": false,
+   "india": "Mumbai headquarters",
+   "call": "Right to pass",
+   "confidence": "High",
+   "fit": "Outside",
+   "reason": "Access. Control was sold, so no minority stake was on offer. This is not a judgement on the business.",
+   "action": "Keep as an exit reference.",
+   "relationship": "Unknown",
+   "status": "Pending review",
+   "watch": false,
+   "score": null,
+   "coverage": 0,
+   "amountNote": "100% of shares. Signed, expected to close by 31 July 2026.",
+   "companyId": "C-innovcare-lifesciences",
+   "updated": "2026-12-23"
+  },
+  "D-202606-fluence-acq": {
+   "company": "Fluence Pharma",
+   "business": "Pharmaceuticals",
+   "sector": "Healthcare",
+   "stage": "Acquisition",
+   "type": "Acquisition",
+   "date": "2026-06-23",
+   "amount": 135,
+   "currency": "INR cr",
+   "investors": "Honasa Consumer",
+   "sources": [
+    {
+     "name": "Inc42 weekly, 21 to 26 June",
+     "url": "https://inc42.com/buzz/from-cred-to-square-yards-indian-startups-raised-1-1-bn-this-week/",
+     "date": "27 June 2026"
+    },
+    {
+     "name": "PrivateCircle June acquisitions (search extract only, page would not open)",
+     "url": "https://blog.privatecircle.co/who-acquired-whom-june-2026-acquisition-deals/",
+     "date": "about 1 July 2026"
+    }
+   ],
+   "valuation": "About ₹233 crore implied for 100% of the equity, if no new shares were issued",
+   "valuationKnown": true,
+   "india": "Listed as an Indian startup in the roundups; not independently checked",
+   "call": "Right to pass",
+   "confidence": "Medium",
+   "fit": "Outside",
+   "reason": "Access. Control was sold, so no minority stake was on offer. This is not a judgement on the business.",
+   "action": "Keep as an exit reference.",
+   "relationship": "Unknown",
+   "status": "Pending review",
+   "watch": false,
+   "score": null,
+   "coverage": 0,
+   "amountNote": "58% stake. The percentage comes from a list published just after the period.",
+   "companyId": "C-fluence-pharma",
+   "updated": "2026-12-23"
+  },
+  "D-202606-kmk-acq": {
+   "company": "KMK Consulting",
+   "business": "Life sciences data analytics",
+   "sector": "Healthcare",
+   "stage": "Acquisition",
+   "type": "Acquisition",
+   "date": "2026-06-27",
+   "amount": null,
+   "currency": "USD m",
+   "investors": "Tredence",
+   "sources": [
+    {
+     "name": "Inc42 weekly, 21 to 26 June",
+     "url": "https://inc42.com/buzz/from-cred-to-square-yards-indian-startups-raised-1-1-bn-this-week/",
+     "date": "27 June 2026"
+    }
+   ],
+   "valuation": "Not disclosed",
+   "valuationKnown": false,
+   "india": "US target. The buyer has Indian operations, so it is flagged as outbound.",
+   "call": "Right to pass",
+   "confidence": "Medium",
+   "fit": "Outside",
+   "reason": "Access. Control was sold, so no minority stake was on offer. This is not a judgement on the business.",
+   "action": "Keep as an exit reference.",
+   "relationship": "Unknown",
+   "status": "Pending review",
+   "watch": false,
+   "score": null,
+   "coverage": 0,
+   "dateNote": "Week of 21 to 26 June, day not given",
+   "companyId": "C-kmk-consulting",
+   "updated": "2026-12-23"
+  },
+  "D-202606-aampe-acq": {
+   "company": "Aampe",
+   "business": "AI marketing agents",
+   "sector": "AI",
+   "stage": "Acquisition",
+   "type": "Acquisition",
+   "date": "2026-06-27",
+   "amount": null,
+   "currency": "USD m",
+   "investors": "MoEngage",
+   "sources": [
+    {
+     "name": "Inc42 weekly, 21 to 26 June",
+     "url": "https://inc42.com/buzz/from-cred-to-square-yards-indian-startups-raised-1-1-bn-this-week/",
+     "date": "27 June 2026"
+    }
+   ],
+   "valuation": "Not disclosed",
+   "valuationKnown": false,
+   "india": "US target. The buyer has Indian operations, so it is flagged as outbound.",
+   "call": "Right to pass",
+   "confidence": "Medium",
+   "fit": "Outside",
+   "reason": "Access. Control was sold, so no minority stake was on offer. This is not a judgement on the business.",
+   "action": "Keep as an exit reference.",
+   "relationship": "Unknown",
+   "status": "Pending review",
+   "watch": false,
+   "score": null,
+   "coverage": 0,
+   "dateNote": "Week of 21 to 26 June, day not given",
+   "amountNote": "All cash",
+   "companyId": "C-aampe",
+   "updated": "2026-12-23"
+  },
+  "D-202606-imerit-acq": {
+   "company": "iMerit",
+   "business": "AI training data services",
+   "sector": "AI",
+   "stage": "Acquisition",
+   "type": "Acquisition",
+   "date": "2026-06-27",
+   "amount": 310,
+   "currency": "USD m",
+   "usd": 310,
+   "investors": "EXL",
+   "sources": [
+    {
+     "name": "Inc42 weekly, 21 to 26 June",
+     "url": "https://inc42.com/buzz/from-cred-to-square-yards-indian-startups-raised-1-1-bn-this-week/",
+     "date": "27 June 2026"
+    }
+   ],
+   "valuation": "Not disclosed",
+   "valuationKnown": false,
+   "india": "India operations reported; share of staff not checked",
+   "call": "Right to pass",
+   "confidence": "Medium",
+   "fit": "Outside",
+   "reason": "Access. Control was sold. The price is a useful exit reference for AI data services.",
+   "action": "Keep as an exit reference.",
+   "relationship": "Unknown",
+   "status": "Pending review",
+   "watch": false,
+   "score": null,
+   "coverage": 0,
+   "dateNote": "Week of 21 to 26 June, day not given",
+   "amountNote": "Up to US$310m, so part is conditional. Agreed, not reported as closed.",
+   "companyId": "C-imerit",
+   "updated": "2026-12-23"
+  },
+  "D-202606-tringbox-seed": {
+   "company": "Tringbox",
+   "business": "AI application; product not described in the roundup",
+   "sector": "AI",
+   "stage": "Seed",
+   "type": "Equity",
+   "date": "2026-06-18",
+   "amount": 5,
+   "currency": "INR cr",
+   "usd": 0.53,
+   "investors": "Nikhil Gandhi, MGB Family Office, Narendra Singh Yadav",
+   "sources": [
+    {
+     "name": "Inc42 weekly, 13 to 19 June",
+     "url": "https://inc42.com/buzz/from-sarvam-to-influish-indian-startups-raised-426-mn-this-week/",
+     "date": "June 2026"
+    },
+    {
+     "name": "StartupTalky daily, 18 June",
+     "url": "https://startuptalky.com/news/daily-indian-startup-funding-roundup-key-news-18-june-2026-loreal-acquires-innovist-nykaa-hits-52-week-high/",
+     "date": "18 June 2026"
+    }
+   ],
+   "valuation": "Not disclosed",
+   "valuationKnown": false,
+   "india": "Listed as an Indian startup in the roundups; not independently checked",
+   "call": "Should have looked closer",
+   "confidence": "Low",
+   "fit": "Partial",
+   "reason": "Roundup evidence only. The company fits a target sector, but nothing found so far supports a decision either way.",
+   "action": "Watch only. This round was below the minimum cheque.",
+   "relationship": "Unknown",
+   "status": "Pending review",
+   "watch": false,
+   "score": null,
+   "coverage": 0,
+   "companyId": "C-tringbox",
+   "updated": "2026-12-26"
+  }
+ },
+ "reviews": {
+  "R-20260601-20260614-v1": {
+   "from": "2026-06-01",
+   "to": "2026-06-14",
+   "run": "26 December 2026",
+   "criteria": 1,
+   "version": 1,
+   "status": "Draft",
+   "coverage": [
+    {
+     "sector": "Healthcare",
+     "level": "Limited",
+     "why": "Startup funding was cross-checked. Hospital, pharma and device acquisitions were searched but few June announcements surfaced."
+    },
+    {
+     "sector": "AI",
+     "level": "Moderate",
+     "why": "Two roundups covered most weeks. Small enterprise rounds are likely missing."
+    },
+    {
+     "sector": "Deep tech",
+     "level": "Moderate",
+     "why": "Roundups plus a specialist search. Semiconductor and quantum deals look thin."
+    }
+   ],
+   "dealIds": [
+    "D-202606-intercosmos",
+    "D-202606-medielaj",
+    "D-202606-truefan-A",
+    "D-202606-estro-seed",
+    "D-202606-innefu-B",
+    "D-202606-byteband-acq",
+    "D-202606-gps-C",
+    "D-202606-immuneel-B",
+    "D-202606-celebal-debt",
+    "D-202606-integra-preA",
+    "D-202606-exponent-B2",
+    "D-202606-hoola",
+    "D-202606-hypernorm-seed",
+    "D-202606-4basecare-B2",
+    "D-202606-biodimension",
+    "D-202606-dream-preA",
+    "D-202606-ethereal-B",
+    "D-202606-equalai-B",
+    "D-202606-rekise-seed",
+    "D-202606-zumutor"
+   ],
+   "newIds": [
+    "D-202606-innefu-B",
+    "D-202606-truefan-A",
+    "D-202606-equalai-B",
+    "D-202606-ethereal-B",
+    "D-202606-exponent-B2",
+    "D-202606-immuneel-B",
+    "D-202606-rekise-seed",
+    "D-202606-celebal-debt",
+    "D-202606-hoola",
+    "D-202606-4basecare-B2",
+    "D-202606-hypernorm-seed",
+    "D-202606-dream-preA",
+    "D-202606-integra-preA",
+    "D-202606-biodimension",
+    "D-202606-estro-seed",
+    "D-202606-medielaj",
+    "D-202606-intercosmos",
+    "D-202606-gps-C",
+    "D-202606-byteband-acq",
+    "D-202606-zumutor"
+   ],
+   "counts": {
+    "raw": 48,
+    "duplicates": 28,
+    "excluded": 5,
+    "unresolved": 5,
+    "shared": 14
+   },
+   "misses": [
+    "D-202606-rekise-seed",
+    "D-202606-immuneel-B",
+    "D-202606-innefu-B"
+   ],
+   "passes": [
+    "D-202606-ethereal-B",
+    "D-202606-gps-C"
+   ],
+   "lessons": [
+    "Defence and maritime robotics attracted seed money after hardware was already in the water. Look for these companies before their first large round.",
+    "A \"new\" round can be months old. Ethereal’s price was in the press about two months before its announcement, so filings are worth watching.",
+    "Price was public for one of 18 equity rounds. The main bottleneck was access to terms, not finding deals."
+   ],
+   "changes": [
+    "First review, so there is nothing to compare with."
+   ],
+   "calls": {
+    "D-202606-intercosmos": {
+     "call": "Should have looked closer",
+     "confidence": "Low",
+     "score": null
+    },
+    "D-202606-medielaj": {
+     "call": "Should have looked closer",
+     "confidence": "Low",
+     "score": null
+    },
+    "D-202606-truefan-A": {
+     "call": "Should have looked closer",
+     "confidence": "Low",
+     "score": null
+    },
+    "D-202606-estro-seed": {
+     "call": "Should have looked closer",
+     "confidence": "Low",
+     "score": null
+    },
+    "D-202606-innefu-B": {
+     "call": "Should have looked closer",
+     "confidence": "Medium",
+     "score": 67.7
+    },
+    "D-202606-byteband-acq": {
+     "call": "Right to pass",
+     "confidence": "Medium",
+     "score": null
+    },
+    "D-202606-gps-C": {
+     "call": "Right to pass",
+     "confidence": "Medium",
+     "score": null
+    },
+    "D-202606-immuneel-B": {
+     "call": "Should have looked closer",
+     "confidence": "Medium",
+     "score": 73.3
+    },
+    "D-202606-celebal-debt": {
+     "call": "Right to pass",
+     "confidence": "High",
+     "score": null
+    },
+    "D-202606-integra-preA": {
+     "call": "Should have looked closer",
+     "confidence": "Low",
+     "score": null
+    },
+    "D-202606-exponent-B2": {
+     "call": "Should have looked closer",
+     "confidence": "Low",
+     "score": null
+    },
+    "D-202606-hoola": {
+     "call": "Should have looked closer",
+     "confidence": "Low",
+     "score": null
+    },
+    "D-202606-hypernorm-seed": {
+     "call": "Should have looked closer",
+     "confidence": "Low",
+     "score": null
+    },
+    "D-202606-4basecare-B2": {
+     "call": "Should have looked closer",
+     "confidence": "Low",
+     "score": 60.0
+    },
+    "D-202606-biodimension": {
+     "call": "Should have looked closer",
+     "confidence": "Low",
+     "score": null
+    },
+    "D-202606-dream-preA": {
+     "call": "Should have looked closer",
+     "confidence": "Low",
+     "score": null
+    },
+    "D-202606-ethereal-B": {
+     "call": "Right to pass",
+     "confidence": "Medium",
+     "score": 48.0
+    },
+    "D-202606-equalai-B": {
+     "call": "Should have looked closer",
+     "confidence": "Low",
+     "score": null
+    },
+    "D-202606-rekise-seed": {
+     "call": "Should have looked closer",
+     "confidence": "Medium",
+     "score": 64.0
+    },
+    "D-202606-zumutor": {
+     "call": "Should have looked closer",
+     "confidence": "Low",
+     "score": null
+    }
+   },
+   "unresolved": [
+    "Rivvun AI, US$7.55m seed, 10 June: Seattle headquarters. Indian investors, but no evidence yet of substantial India operations.",
+    "Clear Robotics, US$1.8m, 8 June: India operations not verified",
+    "KorinMi, about US$1m, 1 June: Sources disagree: clinic chain or consumer brand",
+    "VoltSeal, US$1.5m, 4 June: Not clear whether the product is deep tech",
+    "Bioforlife Meditech, bought by Viyash Scientific, June: Exact date and price not found; source published in July"
+   ]
+  },
+  "R-20260615-20260628-v1": {
+   "from": "2026-06-15",
+   "to": "2026-06-28",
+   "run": "26 December 2026",
+   "criteria": 1,
+   "version": 1,
+   "status": "Draft",
+   "coverage": [
+    {
+     "sector": "Healthcare",
+     "level": "Limited",
+     "why": "Two acquisitions confirmed. Some biotech and device details are missing, and one key acquisitions list would not open."
+    },
+    {
+     "sector": "AI",
+     "level": "Moderate",
+     "why": "Roundups agree on the larger rounds. Several small deals have one source."
+    },
+    {
+     "sector": "Deep tech",
+     "level": "Limited",
+     "why": "Only two funding deals found, which is probably incomplete."
+    }
+   ],
+   "dealIds": [
+    "D-202606-autovrse",
+    "D-202606-sarvam-B",
+    "D-202606-contravault-preA",
+    "D-202606-trackersuite-preA",
+    "D-202606-pramaana-seed",
+    "D-202606-tringbox-seed",
+    "D-202606-ihld",
+    "D-202606-innovcare-acq",
+    "D-202606-maya-seed",
+    "D-202606-fluence-acq",
+    "D-202606-sherlocks-pre",
+    "D-202606-ikin-preA",
+    "D-202606-qosmic-seed",
+    "D-202606-justai-A",
+    "D-202606-superliving-A",
+    "D-202606-aampe-acq",
+    "D-202606-imerit-acq",
+    "D-202606-kmk-acq"
+   ],
+   "newIds": [
+    "D-202606-sarvam-B",
+    "D-202606-pramaana-seed",
+    "D-202606-contravault-preA",
+    "D-202606-autovrse",
+    "D-202606-maya-seed",
+    "D-202606-ihld",
+    "D-202606-trackersuite-preA",
+    "D-202606-justai-A",
+    "D-202606-superliving-A",
+    "D-202606-qosmic-seed",
+    "D-202606-ikin-preA",
+    "D-202606-sherlocks-pre",
+    "D-202606-innovcare-acq",
+    "D-202606-fluence-acq",
+    "D-202606-kmk-acq",
+    "D-202606-aampe-acq",
+    "D-202606-imerit-acq",
+    "D-202606-tringbox-seed"
+   ],
+   "counts": {
+    "raw": 38,
+    "duplicates": 20,
+    "excluded": 6,
+    "unresolved": 3,
+    "shared": 11
+   },
+   "misses": [
+    "D-202606-qosmic-seed",
+    "D-202606-contravault-preA"
+   ],
+   "passes": [
+    "D-202606-sarvam-B"
+   ],
+   "lessons": [
+    "Buyers were active: five acquisitions here against one in the first period. Two periods are too few to call a trend.",
+    "The rounds that best suited a US$1–5m cheque were small and thinly reported. They need direct contact rather than press reading."
+   ],
+   "changes": [
+    "18 deals in this period, none carried over from 1 to 14 June.",
+    "Acquisitions rose from 1 to 5.",
+    "No deal in either period reached \"Should have done\"."
+   ],
+   "calls": {
+    "D-202606-autovrse": {
+     "call": "Should have looked closer",
+     "confidence": "Low",
+     "score": null
+    },
+    "D-202606-sarvam-B": {
+     "call": "Right to pass",
+     "confidence": "High",
+     "score": null
+    },
+    "D-202606-contravault-preA": {
+     "call": "Should have looked closer",
+     "confidence": "Low",
+     "score": null
+    },
+    "D-202606-trackersuite-preA": {
+     "call": "Should have looked closer",
+     "confidence": "Low",
+     "score": null
+    },
+    "D-202606-pramaana-seed": {
+     "call": "Should have looked closer",
+     "confidence": "Low",
+     "score": null
+    },
+    "D-202606-tringbox-seed": {
+     "call": "Should have looked closer",
+     "confidence": "Low",
+     "score": null
+    },
+    "D-202606-ihld": {
+     "call": "Should have looked closer",
+     "confidence": "Low",
+     "score": null
+    },
+    "D-202606-innovcare-acq": {
+     "call": "Right to pass",
+     "confidence": "High",
+     "score": null
+    },
+    "D-202606-maya-seed": {
+     "call": "Should have looked closer",
+     "confidence": "Low",
+     "score": null
+    },
+    "D-202606-fluence-acq": {
+     "call": "Right to pass",
+     "confidence": "Medium",
+     "score": null
+    },
+    "D-202606-sherlocks-pre": {
+     "call": "Should have looked closer",
+     "confidence": "Low",
+     "score": null
+    },
+    "D-202606-ikin-preA": {
+     "call": "Should have looked closer",
+     "confidence": "Low",
+     "score": null
+    },
+    "D-202606-qosmic-seed": {
+     "call": "Should have looked closer",
+     "confidence": "Low",
+     "score": null
+    },
+    "D-202606-justai-A": {
+     "call": "Should have looked closer",
+     "confidence": "Low",
+     "score": null
+    },
+    "D-202606-superliving-A": {
+     "call": "Should have looked closer",
+     "confidence": "Low",
+     "score": null
+    },
+    "D-202606-aampe-acq": {
+     "call": "Right to pass",
+     "confidence": "Medium",
+     "score": null
+    },
+    "D-202606-imerit-acq": {
+     "call": "Right to pass",
+     "confidence": "Medium",
+     "score": null
+    },
+    "D-202606-kmk-acq": {
+     "call": "Right to pass",
+     "confidence": "Medium",
+     "score": null
+    }
+   },
+   "unresolved": [
+    "Hang Ten Systems, US$32m seed, 25 June: Only a founder link to India was found",
+    "Bodycraft, Series A: Exact date not verified; may fall on 29 June",
+    "Bharat Innovates showcase commitments, 16 June: Aggregate pledges, not individual deals"
+   ]
+  },
+  "R-20260608-20260621-v1": {
+   "from": "2026-06-08",
+   "to": "2026-06-21",
+   "run": "26 December 2026",
+   "criteria": 1,
+   "version": 1,
+   "status": "Draft",
+   "coverage": [
+    {
+     "sector": "Healthcare",
+     "level": "Limited",
+     "why": "Startup funding was cross-checked. Hospital, pharma and device acquisitions were searched but few June announcements surfaced."
+    },
+    {
+     "sector": "AI",
+     "level": "Moderate",
+     "why": "Two roundups covered most weeks. Small enterprise rounds are likely missing."
+    },
+    {
+     "sector": "Deep tech",
+     "level": "Moderate",
+     "why": "Roundups plus a specialist search. Semiconductor and quantum deals look thin."
+    }
+   ],
+   "dealIds": [
+    "D-202606-gps-C",
+    "D-202606-immuneel-B",
+    "D-202606-celebal-debt",
+    "D-202606-integra-preA",
+    "D-202606-exponent-B2",
+    "D-202606-hoola",
+    "D-202606-hypernorm-seed",
+    "D-202606-4basecare-B2",
+    "D-202606-biodimension",
+    "D-202606-dream-preA",
+    "D-202606-ethereal-B",
+    "D-202606-equalai-B",
+    "D-202606-rekise-seed",
+    "D-202606-zumutor",
+    "D-202606-autovrse",
+    "D-202606-sarvam-B",
+    "D-202606-contravault-preA",
+    "D-202606-trackersuite-preA",
+    "D-202606-pramaana-seed",
+    "D-202606-tringbox-seed",
+    "D-202606-ihld",
+    "D-202606-innovcare-acq",
+    "D-202606-maya-seed"
+   ],
+   "newIds": [],
+   "counts": {
+    "raw": 63,
+    "duplicates": 40,
+    "excluded": 0,
+    "unresolved": 0,
+    "shared": 20
+   },
+   "misses": [
+    "D-202606-rekise-seed",
+    "D-202606-immuneel-B"
+   ],
+   "passes": [
+    "D-202606-ethereal-B",
+    "D-202606-gps-C",
+    "D-202606-sarvam-B"
+   ],
+   "lessons": [],
+   "changes": [
+    "Overlap check only. No new deals and no changed calls."
+   ],
+   "calls": {
+    "D-202606-gps-C": {
+     "call": "Right to pass",
+     "confidence": "Medium",
+     "score": null
+    },
+    "D-202606-immuneel-B": {
+     "call": "Should have looked closer",
+     "confidence": "Medium",
+     "score": 73.3
+    },
+    "D-202606-celebal-debt": {
+     "call": "Right to pass",
+     "confidence": "High",
+     "score": null
+    },
+    "D-202606-integra-preA": {
+     "call": "Should have looked closer",
+     "confidence": "Low",
+     "score": null
+    },
+    "D-202606-exponent-B2": {
+     "call": "Should have looked closer",
+     "confidence": "Low",
+     "score": null
+    },
+    "D-202606-hoola": {
+     "call": "Should have looked closer",
+     "confidence": "Low",
+     "score": null
+    },
+    "D-202606-hypernorm-seed": {
+     "call": "Should have looked closer",
+     "confidence": "Low",
+     "score": null
+    },
+    "D-202606-4basecare-B2": {
+     "call": "Should have looked closer",
+     "confidence": "Low",
+     "score": 60.0
+    },
+    "D-202606-biodimension": {
+     "call": "Should have looked closer",
+     "confidence": "Low",
+     "score": null
+    },
+    "D-202606-dream-preA": {
+     "call": "Should have looked closer",
+     "confidence": "Low",
+     "score": null
+    },
+    "D-202606-ethereal-B": {
+     "call": "Right to pass",
+     "confidence": "Medium",
+     "score": 48.0
+    },
+    "D-202606-equalai-B": {
+     "call": "Should have looked closer",
+     "confidence": "Low",
+     "score": null
+    },
+    "D-202606-rekise-seed": {
+     "call": "Should have looked closer",
+     "confidence": "Medium",
+     "score": 64.0
+    },
+    "D-202606-zumutor": {
+     "call": "Should have looked closer",
+     "confidence": "Low",
+     "score": null
+    },
+    "D-202606-autovrse": {
+     "call": "Should have looked closer",
+     "confidence": "Low",
+     "score": null
+    },
+    "D-202606-sarvam-B": {
+     "call": "Right to pass",
+     "confidence": "High",
+     "score": null
+    },
+    "D-202606-contravault-preA": {
+     "call": "Should have looked closer",
+     "confidence": "Low",
+     "score": null
+    },
+    "D-202606-trackersuite-preA": {
+     "call": "Should have looked closer",
+     "confidence": "Low",
+     "score": null
+    },
+    "D-202606-pramaana-seed": {
+     "call": "Should have looked closer",
+     "confidence": "Low",
+     "score": null
+    },
+    "D-202606-tringbox-seed": {
+     "call": "Should have looked closer",
+     "confidence": "Low",
+     "score": null
+    },
+    "D-202606-ihld": {
+     "call": "Should have looked closer",
+     "confidence": "Low",
+     "score": null
+    },
+    "D-202606-innovcare-acq": {
+     "call": "Right to pass",
+     "confidence": "High",
+     "score": null
+    },
+    "D-202606-maya-seed": {
+     "call": "Should have looked closer",
+     "confidence": "Low",
+     "score": null
+    }
+   },
+   "label": "overlap check"
+  }
+ },
+ "conflicts": {
+  "D-202606-ethereal-B--amount": {
+   "dealId": "D-202606-ethereal-B",
+   "field": "amount",
+   "label": "Round size in rupees",
+   "versions": [
+    {
+     "value": "₹264.5 crore",
+     "from": "Lucidity Insights",
+     "url": "https://lucidityinsights.com/news/ethereal-machines-secures-285m-series-b",
+     "asOf": "2026-04-26"
+    },
+    {
+     "value": "₹272 crore",
+     "from": "StartupTalky",
+     "url": "https://startuptalky.com/news/daily-indian-funding-roundup-key-news-11-june-2026/",
+     "asOf": "2026-06-11"
+    }
+   ],
+   "recommended": 0,
+   "why": "The first figure comes with a breakdown by investor and appears in two reports. The second may use a different exchange rate. Both report US$28.5m."
+  },
+  "D-202606-4basecare-B2--valuation": {
+   "dealId": "D-202606-4basecare-B2",
+   "field": "valuation",
+   "label": "What ₹128 crore means",
+   "versions": [
+    {
+     "value": "Total raised in the Series B",
+     "from": "BW Disrupt",
+     "url": "https://www.bwdisrupt.com/article/oncology-company-4basecare-raises-additional-rs-38-cr-from-growx-ventures-existing-investors-610368",
+     "asOf": "2026-06-11"
+    },
+    {
+     "value": "Valuation",
+     "from": "Startups Digest",
+     "url": "https://startupsdigest.com/posts/4basecare-raises-38cr-series-b/",
+     "asOf": "2026-06-11"
+    }
+   ],
+   "recommended": 0,
+   "why": "Two other reports also describe ₹128 crore as the amount raised."
+  }
+ },
+ "links": {
+  "L-example": {
+   "name": "Deal sourcing (example)",
+   "type": "Deal sourcing",
+   "url": "",
+   "purpose": "Check whether we had already found each company",
+   "access": "Read and write",
+   "frequency": "During every Deal Intelligence Agent run",
+   "enabled": true,
+   "example": true,
+   "changedAt": "2026-12-23T00:00:00Z"
+  }
+ },
+ "sourceChecks": {
+  "S-entrackr": {
+   "lastAttempt": "2026-12-26T15:20:00Z",
+   "lastSuccess": "2026-12-26T15:20:00Z",
+   "result": "ok",
+   "found": 20,
+   "unique": 2,
+   "items": [
+    {
+     "dealId": "D-202606-innefu-B",
+     "url": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-june-1-june-6-12007025"
+    },
+    {
+     "dealId": "D-202606-truefan-A",
+     "url": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-june-1-june-6-12007025"
+    },
+    {
+     "dealId": "D-202606-equalai-B",
+     "url": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-june-8-june-13-12033344"
+    },
+    {
+     "dealId": "D-202606-ethereal-B",
+     "url": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-june-8-june-13-12033344"
+    },
+    {
+     "dealId": "D-202606-exponent-B2",
+     "url": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-june-8-june-13-12033344"
+    },
+    {
+     "dealId": "D-202606-immuneel-B",
+     "url": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-june-8-june-13-12033344"
+    },
+    {
+     "dealId": "D-202606-rekise-seed",
+     "url": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-june-8-june-13-12033344"
+    },
+    {
+     "dealId": "D-202606-celebal-debt",
+     "url": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-june-8-june-13-12033344"
+    },
+    {
+     "dealId": "D-202606-hoola",
+     "url": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-june-8-june-13-12033344"
+    },
+    {
+     "dealId": "D-202606-4basecare-B2",
+     "url": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-june-8-june-13-12033344"
+    },
+    {
+     "dealId": "D-202606-gps-C",
+     "url": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-june-8-june-13-12033344"
+    },
+    {
+     "dealId": "D-202606-byteband-acq",
+     "url": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-june-1-june-6-12007025"
+    },
+    {
+     "dealId": "D-202606-sarvam-B",
+     "url": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-june-15-june-20-12056007"
+    },
+    {
+     "dealId": "D-202606-pramaana-seed",
+     "url": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-june-15-june-20-12056007"
+    },
+    {
+     "dealId": "D-202606-contravault-preA",
+     "url": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-june-15-june-20-12056007"
+    },
+    {
+     "dealId": "D-202606-autovrse",
+     "url": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-june-15-june-20-12056007"
+    },
+    {
+     "dealId": "D-202606-maya-seed",
+     "url": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-june-15-june-20-12056007"
+    },
+    {
+     "dealId": "D-202606-ihld",
+     "url": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-june-15-june-20-12056007"
+    },
+    {
+     "dealId": "D-202606-zumutor",
+     "url": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-june-15-june-20-12056007"
+    },
+    {
+     "dealId": "D-202606-qosmic-seed",
+     "url": "https://entrackr.com/report/weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-june-22-june-27-12110860"
+    }
+   ],
+   "runId": "RUN-demo"
+  },
+  "S-inc42": {
+   "lastAttempt": "2026-12-26T15:20:00Z",
+   "lastSuccess": "2026-12-26T15:20:00Z",
+   "result": "ok",
+   "found": 29,
+   "unique": 8,
+   "items": [
+    {
+     "dealId": "D-202606-equalai-B",
+     "url": "https://inc42.com/buzz/from-gps-renewables-to-equal-ai-indian-startups-raised-243-mn-this-week/"
+    },
+    {
+     "dealId": "D-202606-ethereal-B",
+     "url": "https://inc42.com/buzz/from-gps-renewables-to-equal-ai-indian-startups-raised-243-mn-this-week/"
+    },
+    {
+     "dealId": "D-202606-exponent-B2",
+     "url": "https://inc42.com/buzz/from-gps-renewables-to-equal-ai-indian-startups-raised-243-mn-this-week/"
+    },
+    {
+     "dealId": "D-202606-immuneel-B",
+     "url": "https://inc42.com/buzz/from-gps-renewables-to-equal-ai-indian-startups-raised-243-mn-this-week/"
+    },
+    {
+     "dealId": "D-202606-rekise-seed",
+     "url": "https://inc42.com/buzz/from-gps-renewables-to-equal-ai-indian-startups-raised-243-mn-this-week/"
+    },
+    {
+     "dealId": "D-202606-celebal-debt",
+     "url": "https://inc42.com/buzz/from-gps-renewables-to-equal-ai-indian-startups-raised-243-mn-this-week/"
+    },
+    {
+     "dealId": "D-202606-hoola",
+     "url": "https://inc42.com/buzz/from-gps-renewables-to-equal-ai-indian-startups-raised-243-mn-this-week/"
+    },
+    {
+     "dealId": "D-202606-4basecare-B2",
+     "url": "https://inc42.com/buzz/from-gps-renewables-to-equal-ai-indian-startups-raised-243-mn-this-week/"
+    },
+    {
+     "dealId": "D-202606-hypernorm-seed",
+     "url": "https://inc42.com/buzz/from-gps-renewables-to-equal-ai-indian-startups-raised-243-mn-this-week/"
+    },
+    {
+     "dealId": "D-202606-dream-preA",
+     "url": "https://inc42.com/buzz/from-gps-renewables-to-equal-ai-indian-startups-raised-243-mn-this-week/"
+    },
+    {
+     "dealId": "D-202606-integra-preA",
+     "url": "https://inc42.com/buzz/from-gps-renewables-to-equal-ai-indian-startups-raised-243-mn-this-week/"
+    },
+    {
+     "dealId": "D-202606-biodimension",
+     "url": "https://inc42.com/buzz/from-gps-renewables-to-equal-ai-indian-startups-raised-243-mn-this-week/"
+    },
+    {
+     "dealId": "D-202606-gps-C",
+     "url": "https://inc42.com/buzz/from-gps-renewables-to-equal-ai-indian-startups-raised-243-mn-this-week/"
+    },
+    {
+     "dealId": "D-202606-sarvam-B",
+     "url": "https://inc42.com/buzz/from-sarvam-to-influish-indian-startups-raised-426-mn-this-week/"
+    },
+    {
+     "dealId": "D-202606-pramaana-seed",
+     "url": "https://inc42.com/buzz/from-sarvam-to-influish-indian-startups-raised-426-mn-this-week/"
+    },
+    {
+     "dealId": "D-202606-contravault-preA",
+     "url": "https://inc42.com/buzz/from-sarvam-to-influish-indian-startups-raised-426-mn-this-week/"
+    },
+    {
+     "dealId": "D-202606-autovrse",
+     "url": "https://inc42.com/buzz/from-sarvam-to-influish-indian-startups-raised-426-mn-this-week/"
+    },
+    {
+     "dealId": "D-202606-zumutor",
+     "url": "https://inc42.com/buzz/from-sarvam-to-influish-indian-startups-raised-426-mn-this-week/"
+    },
+    {
+     "dealId": "D-202606-trackersuite-preA",
+     "url": "https://inc42.com/buzz/from-sarvam-to-influish-indian-startups-raised-426-mn-this-week/"
+    },
+    {
+     "dealId": "D-202606-justai-A",
+     "url": "https://inc42.com/buzz/from-cred-to-square-yards-indian-startups-raised-1-1-bn-this-week/"
+    },
+    {
+     "dealId": "D-202606-superliving-A",
+     "url": "https://inc42.com/buzz/from-cred-to-square-yards-indian-startups-raised-1-1-bn-this-week/"
+    },
+    {
+     "dealId": "D-202606-qosmic-seed",
+     "url": "https://inc42.com/buzz/from-cred-to-square-yards-indian-startups-raised-1-1-bn-this-week/"
+    },
+    {
+     "dealId": "D-202606-ikin-preA",
+     "url": "https://inc42.com/buzz/from-cred-to-square-yards-indian-startups-raised-1-1-bn-this-week/"
+    },
+    {
+     "dealId": "D-202606-sherlocks-pre",
+     "url": "https://inc42.com/buzz/from-cred-to-square-yards-indian-startups-raised-1-1-bn-this-week/"
+    },
+    {
+     "dealId": "D-202606-fluence-acq",
+     "url": "https://inc42.com/buzz/from-cred-to-square-yards-indian-startups-raised-1-1-bn-this-week/"
+    },
+    {
+     "dealId": "D-202606-kmk-acq",
+     "url": "https://inc42.com/buzz/from-cred-to-square-yards-indian-startups-raised-1-1-bn-this-week/"
+    },
+    {
+     "dealId": "D-202606-aampe-acq",
+     "url": "https://inc42.com/buzz/from-cred-to-square-yards-indian-startups-raised-1-1-bn-this-week/"
+    },
+    {
+     "dealId": "D-202606-imerit-acq",
+     "url": "https://inc42.com/buzz/from-cred-to-square-yards-indian-startups-raised-1-1-bn-this-week/"
+    },
+    {
+     "dealId": "D-202606-tringbox-seed",
+     "url": "https://inc42.com/buzz/from-sarvam-to-influish-indian-startups-raised-426-mn-this-week/"
+    }
+   ],
+   "runId": "RUN-demo"
+  },
+  "S-yourstory": {
+   "lastAttempt": "2026-12-26T15:20:00Z",
+   "lastSuccess": "2026-12-26T15:20:00Z",
+   "result": "ok",
+   "found": 2,
+   "unique": 0,
+   "items": [
+    {
+     "dealId": "D-202606-contravault-preA",
+     "url": "https://yourstory.com/2026/06/startup-news-and-updates-daily-roundup-june-16-2026"
+    },
+    {
+     "dealId": "D-202606-trackersuite-preA",
+     "url": "https://yourstory.com/2026/06/startup-news-and-updates-daily-roundup-june-16-2026"
+    }
+   ],
+   "runId": "RUN-demo"
+  },
+  "S-business-standard": {
+   "lastAttempt": "2026-12-26T15:20:00Z",
+   "lastSuccess": "2026-12-26T15:20:00Z",
+   "result": "ok",
+   "found": 1,
+   "unique": 0,
+   "items": [
+    {
+     "dealId": "D-202606-rekise-seed",
+     "url": "https://www.business-standard.com/companies/start-ups/rekise-marine-raises-9-7-mn-led-by-nikhil-kamath-s-firm-and-accel-126061200902_1.html"
+    }
+   ],
+   "runId": "RUN-demo"
+  },
+  "S-economic-times": {
+   "lastAttempt": "2026-12-26T15:20:00Z",
+   "lastSuccess": "2026-12-26T15:20:00Z",
+   "result": "ok",
+   "found": 1,
+   "unique": 0,
+   "items": [
+    {
+     "dealId": "D-202606-innefu-B",
+     "url": "https://www.inkl.com/news/ai-startup-innefu-labs-bags-30-million-in-funding-from-panthera-growth-partners"
+    }
+   ],
+   "runId": "RUN-demo",
+   "error": "Read through a syndicated copy on inkl.com."
+  },
+  "S-privatecircle": {
+   "lastAttempt": "2026-12-26T15:20:00Z",
+   "result": "blocked",
+   "error": "The page would not open. Two entries were seen in search results only.",
+   "runId": "RUN-demo"
+  }
+ },
+ "runs": {
+  "RUN-demo": {
+   "from": "2026-06-01",
+   "to": "2026-06-28",
+   "startedAt": "2026-12-26T14:50:00Z",
+   "finishedAt": "2026-12-26T15:20:00Z",
+   "status": "Succeeded",
+   "trigger": "On request",
+   "criteria": 1,
+   "checked": 6,
+   "failed": 1,
+   "note": "Demonstration research covering both June periods and the overlap check."
+  }
+ },
+ "audit": {
+  "A-demo-1": {
+   "at": "2026-12-26T15:20:00Z",
+   "tz": "Asia/Kolkata",
+   "actor": {
+    "type": "claude"
+   },
+   "action": "Ran review",
+   "record": {
+    "col": "runs",
+    "id": "RUN-demo",
+    "label": "1 to 28 June 2026"
+   },
+   "runId": "RUN-demo",
+   "result": "Succeeded",
+   "changes": [],
+   "events": [
+    "Opened two weekly roundups for each week",
+    "Searched healthcare, AI and deep tech separately, then acquisitions",
+    "PrivateCircle acquisitions page would not open",
+    "38 deals saved, 0 duplicates kept",
+    "CARPL.ai, Ayati Devices and Cellogen were found but announced in July, August and May, so they were left out",
+    "Overlap check for 8 to 21 June: 23 deals, each counted once"
+   ]
+  }
+ },
+ "team": {
+  "U-demo-partner": {
+   "name": "Sample Partner",
+   "role": "Partner",
+   "active": true
+  },
+  "U-demo-principal": {
+   "name": "Sample Principal",
+   "role": "Principal",
+   "active": true
+  }
+ }
+}
